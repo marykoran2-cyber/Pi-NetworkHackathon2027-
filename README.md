@@ -2,6 +2,8 @@
 
 Xpanse is a unified experience for discovering apps, creators, and services across the Pi Network ecosystem.
 
+Repository: Pi-NetworkHackathon2027-
+
 ## Development
 
 ```bash
